@@ -30,7 +30,7 @@ export function markazImageUrl(value: unknown): string | null {
 }
 
 // Photos uploaded in the manager panel are stored in the Hatizon-images GitHub repo and served through jsDelivr.
-export const hatizonPhotoBase = "https://cdn.jsdelivr.net/gh/Ali4760/Hatizon-images@main/";
+export const hatizonPhotoBase = "https://cdn.jsdelivr.net/gh/zero2o4o/Hatizon-images@main/";
 
 export function hatizonPhotoUrl(value: unknown): string | null {
   if (typeof value !== "string" || !value.startsWith(hatizonPhotoBase)) return null;

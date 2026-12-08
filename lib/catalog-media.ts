@@ -7,7 +7,7 @@ import { hatizonPhotoBase } from "./product-images";
 
 export const maxImageBytes = 5 * 1024 * 1024;
 
-const photoRepo = "Ali4760/Hatizon-images";
+const photoRepo = "zero2o4o/Hatizon-images";
 
 // Photos are converted to a small WebP, committed to the public Hatizon-images GitHub repo,
 // and served through the jsDelivr CDN. The file name is the image hash, so each photo has one stable URL.

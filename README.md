@@ -16,7 +16,7 @@ Without Firestore credentials, local development automatically uses an in-memory
 
 ## Catalog, photos, and WhatsApp checkout
 
-- **Own products & GitHub photos:** In **Products → Add product**, photos uploaded in the manager panel are converted to WebP (`sharp`), committed to `Ali4760/Hatizon-images` via the GitHub API (`GITHUB_TOKEN`), and served via jsDelivr (`https://cdn.jsdelivr.net/gh/Ali4760/Hatizon-images@main/...`).
+- **Own products & GitHub photos:** In **Products → Add product**, photos uploaded in the manager panel are converted to WebP (`sharp`), committed to `zero2o4o/Hatizon-images` via the GitHub API (`GITHUB_TOKEN`), and served via jsDelivr (`https://cdn.jsdelivr.net/gh/zero2o4o/Hatizon-images@main/...`).
 - **Markaz imports:** In **Import products**, upload a Markaz CSV/XLSX export to create unpublished drafts. Approved `static.markaz.app/appContentImages/` URLs load directly in the browser without rehosting.
 - **Batch publishing:** Save multiple products as drafts with photos, review them, select the ready drafts in **Products**, and click **Publish selected** to push them live together without redeploying the site.
 - **WhatsApp checkout:** Shoppers add items to their cart, optionally enter a city/name/address, get a server-verified PKR quote (`/api/cart/quote`), and tap **Order on WhatsApp** to open a pre-filled `wa.me` chat.
@@ -25,7 +25,7 @@ Without Firestore credentials, local development automatically uses an in-memory
 
 1. Enable **Cloud Firestore** (Native mode) in Firebase project `hatizon-38a30` and deploy `firestore.rules`.
 2. Set production secrets in Firebase App Hosting:
-   - `GITHUB_TOKEN` (fine-grained token limited to `Ali4760/Hatizon-images` with Contents Read/Write)
+   - `GITHUB_TOKEN` (fine-grained token limited to `zero2o4o/Hatizon-images` with Contents Read/Write)
    - `HAZITON_ADMIN_EMAIL`, `HAZITON_ADMIN_PASSWORD_HASH`, `HAZITON_SESSION_SECRET`, `HAZITON_ADMIN_TOTP_SECRET`
 3. Uncomment those secrets in `apphosting.yaml`.
 4. Seed the initial catalog (optional) with `npm run seed` after authenticating with Google Cloud ADC.

@@ -9,7 +9,7 @@ const config: NextConfig = {
   images: { formats: ["image/avif", "image/webp"], minimumCacheTTL: 3600,
     remotePatterns: [
       { protocol: "https", hostname: "static.markaz.app", port: "", pathname: "/appContentImages/**", search: "" },
-      { protocol: "https", hostname: "cdn.jsdelivr.net", port: "", pathname: "/gh/Ali4760/Hatizon-images@main/**", search: "" },
+      { protocol: "https", hostname: "cdn.jsdelivr.net", port: "", pathname: "/gh/zero2o4o/Hatizon-images@main/**", search: "" },
     ],
   },
   async headers() {
